@@ -14,7 +14,7 @@
 
 **AI/ML · Embedded Systems · UAVs · Engineering Research**
 
-**UET Peshawar **
+**UET Peshawar -Nowshera Campus **
 
 <br>
 
